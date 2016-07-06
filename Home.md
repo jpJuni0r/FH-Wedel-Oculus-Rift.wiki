@@ -6,11 +6,11 @@
 
 ## PC-Setup
 
-- Grafiktreiber updaten.
-- Oculus Rift Setup-tool runterladen (https://www.oculus.com/setup/).
-- Einen neuen Oculus-Account anlegen, oder einen Schulaccount nutzen.
-- Setup-tool starten und den Anweisungen folgen: Die Software führt einen durch den Prozess der Inbetriebnahme der Hardware.
-- In den _General Settings_ der Oculus-Software Spiele aus Fremdquellen erlauben, sodass eigene VR-Spiele gestartet werden können.
+1. Grafiktreiber updaten.
+2. Oculus Rift Setup-tool runterladen (https://www.oculus.com/setup/).
+3. Einen neuen Oculus-Account anlegen, oder einen Schulaccount nutzen.
+4. Setup-tool starten und den Anweisungen folgen: Die Software führt einen durch den Prozess der Inbetriebnahme der Hardware.
+5. In den _General Settings_ der Oculus-Software Spiele aus Fremdquellen erlauben, sodass eigene VR-Spiele gestartet werden können.
 
 ## Umgebungs-Setup
 
