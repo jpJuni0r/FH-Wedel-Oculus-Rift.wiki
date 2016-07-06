@@ -23,16 +23,8 @@
 
 - Wenn die Brille richtig eingerichtet hat, erscheint oben rechts in Steam ein `VR`-Button, welcher Steam-VR startet.
 - Nun muss in Steam-VR ein _Room-Setup_ durchgeführt werden. Auch hier wird man vom Programm geleitet.
-- Hat man Seam-VR nun richtig konfiguriert, sollte bei VR-Spielen der Steam `Play`-Button durch `Play in VR` ersetzt worden sein.
+- Hat man Steam-VR nun richtig konfiguriert, sollte bei VR-Spielen der Steam `Play`-Button durch `Play in VR` ersetzt worden sein.
 
-## Hinweise
+## Treiber
+Die Oculus Treiber sind nach der Installation der Oculus Software im Pfad `Platzhalter` zufinden.
 
-(Platzhalter)
-
-Vorsicht ist die Mutter der Porzellanschüssel.  
-Käse schließt den Magen.  
-Lieber schweigen und wie ein Narr erscheinen, als zu sprechen und jeden Zweifel zu beseitigen.  
-Das einzige _Verdikt_ heißt Rache, eine **Vendetta**. Heilig wie ein _Votiv_ und nicht vergebens.  
-The cake is a lie.  
-AI is the new UI.  
-Das Leben ist ein Wettbewerb.  
